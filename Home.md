@@ -1,0 +1,2 @@
+Welcome to the zertuu123.github.io wiki!
+Jour 1 : découverte des locaux + de certains langage (HTML/CSS) en découverte de 1H par jour cela m’a permis de découvrir les bases de la programmation en html et de connaitre un peux le css (voir photos prise) (le html est le langage le + simple a coder parmi les langage de programmation)sa ma tellement exciter que J’ai demandé à programmer/coder dès le premier jour et J’ai pu faire un premier test !!!! c’est incroyable je vais continuer sur cette lancer !!!!
